@@ -52,7 +52,7 @@ class MealPriceRow extends StatelessWidget {
         ),
         SizedBox(width: 5),
         Text(
-          "$price",
+          "${price * count}",
           overflow: TextOverflow.ellipsis,
           style: TextStyle(
             color: Color(0xFF27214D),

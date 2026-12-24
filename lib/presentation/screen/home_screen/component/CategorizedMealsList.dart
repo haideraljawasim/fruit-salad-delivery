@@ -28,6 +28,8 @@ class CategorizedMealsList extends StatelessWidget {
   Widget _buildMealsList() {
     return ListView.builder(
       scrollDirection: Axis.horizontal,
+      clipBehavior: Clip.none,
+      padding: const EdgeInsetsDirectional.only(end: 24),
       itemCount: meals.length,
       itemBuilder: (context, index) {
         return CategorizedMealCard(

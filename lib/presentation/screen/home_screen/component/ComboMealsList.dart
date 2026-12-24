@@ -18,6 +18,8 @@ class ComboMealsList extends StatelessWidget {
       height: 183,
       child: ListView.builder(
         scrollDirection: Axis.horizontal,
+        clipBehavior: Clip.none,
+        padding: const EdgeInsetsDirectional.only(end: 24),
         itemCount: meals.length,
         itemBuilder: (context, index) {
           return ComboMealCard(onMealClicked: onMealClicked, meal: meals[index]);
